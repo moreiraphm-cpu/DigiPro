@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container .background-image {
+    position: fixed;
+    top: 200px;
+    height: 1000px;
+    z-index: -1;
+}
+
+.login-container {
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    width: 400px;
+}
+
+.login-container h1 {
+    position: absolute;
+    top: 65px;
+    right: 90px;
+    margin-bottom: 10px;
+    font-size: 3rem;
+    color: #333;
+}
+
+.input-container {
+    position: absolute;
+    top: 130px;
+    left: 30px;
+    width: 400px;
+}
+
+.input-container input {
+    width: 170px;
+    padding: 5px;
+    margin-bottom: 15px;
+    margin-left: 5px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.login-container .entry {
+    position: absolute;
+    padding: 1px;
+    top: 185px;
+    left: 55px;
+    width: 120px;
+    background-color: none;
+    color: rgb(0, 0, 0);
+    border: 1px solid #000000;
+    border-radius: 3px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0,5s;
+}
+
+.login-container .signup {
+    position: absolute;
+    padding: 1px;
+    top: 185px;
+    left: 230px;
+    width: 120px;
+    background-color: none;
+    color: rgb(0, 0, 0);
+    border: 1px solid #000000;
+    border-radius: 3px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0,5s;
+}
+
+.login-container button:hover {
+    background-color: #c0ccda;
+}
